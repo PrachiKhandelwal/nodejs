@@ -1,0 +1,6 @@
+//Types of modules in node.js:
+
+ * 1. Built-in modules
+ * 2. 3rd party modules (npm install)
+ * 3. Custom (my own) modules
+
